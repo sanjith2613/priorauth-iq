@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Environments & secrets (never commit keys)
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.token_cache.json
+
+# Generated artifacts (rebuilt by `python -m priorauth.pipeline`)
+data/sample_docs/*
+data/m365_mock/*
+data/history/*
+data/processed/*
+reports/*
+ci_output/
+!**/.gitkeep
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

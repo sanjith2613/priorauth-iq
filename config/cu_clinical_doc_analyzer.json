@@ -1,0 +1,135 @@
+{
+  "description": "PriorAuth IQ: classify prior-authorization documents and extract request fields and clinical facts",
+  "baseAnalyzerId": "prebuilt-document",
+  "config": {
+    "enableOcr": true,
+    "enableLayout": true,
+    "returnDetails": true
+  },
+  "fieldSchema": {
+    "name": "priorauth_document",
+    "description": "Prior-authorization review fields",
+    "fields": {
+      "DocumentType": {
+        "type": "string",
+        "method": "classify",
+        "description": "Kind of prior-authorization document",
+        "enum": [
+          "pa_request",
+          "clinical_note",
+          "additional_info",
+          "unknown"
+        ]
+      },
+      "RequestId": {
+        "type": "string",
+        "method": "extract",
+        "description": "Prior-authorization request id in the form PAR_ followed by 4 digits",
+        "estimateSourceAndConfidence": true
+      },
+      "MemberId": {
+        "type": "string",
+        "method": "extract",
+        "description": "Health plan member id in the form MBR_ followed by 5 digits",
+        "estimateSourceAndConfidence": true
+      },
+      "ProviderId": {
+        "type": "string",
+        "method": "generate",
+        "description": "Requesting or authoring provider id, normalized to PRV_ followed by 4 digits"
+      },
+      "OrganizationId": {
+        "type": "string",
+        "method": "generate",
+        "description": "Provider organization id, normalized to ORG_ followed by 3 digits"
+      },
+      "CptCode": {
+        "type": "string",
+        "method": "extract",
+        "description": "Five-digit CPT code of the requested service",
+        "estimateSourceAndConfidence": true
+      },
+      "Icd10Code": {
+        "type": "string",
+        "method": "extract",
+        "description": "ICD-10-CM diagnosis code such as M54.16",
+        "estimateSourceAndConfidence": true
+      },
+      "Urgency": {
+        "type": "string",
+        "method": "classify",
+        "description": "Request urgency",
+        "enum": [
+          "expedited",
+          "standard"
+        ]
+      },
+      "ConservativeTherapyWeeks": {
+        "type": "integer",
+        "method": "generate",
+        "description": "Total weeks of conservative therapy (physical therapy, medication) documented; empty if not documented"
+      },
+      "RedFlag": {
+        "type": "string",
+        "method": "generate",
+        "description": "Red-flag finding (neurological deficit, cauda equina, cancer history, fracture); 'none' if the note says there are none; empty if not mentioned"
+      },
+      "ImagingConfirmed": {
+        "type": "string",
+        "method": "generate",
+        "description": "'yes' if MRI or other imaging confirms a meniscal tear, 'no' if no imaging was done or it does not confirm; empty if not mentioned"
+      },
+      "MechanicalSymptoms": {
+        "type": "string",
+        "method": "generate",
+        "description": "'yes' if the knee locks or catches, 'no' if denied; empty if not mentioned"
+      },
+      "HomeSleepTestResult": {
+        "type": "string",
+        "method": "classify",
+        "description": "Result of a home sleep apnea test",
+        "enum": [
+          "positive",
+          "negative",
+          "inconclusive",
+          "not performed"
+        ]
+      },
+      "Comorbidity": {
+        "type": "string",
+        "method": "generate",
+        "description": "Relevant comorbidity (heart failure, COPD, type 2 diabetes, hypertension, sleep apnea); 'none' if the note says none; empty if not mentioned"
+      },
+      "FunctionalProgress": {
+        "type": "string",
+        "method": "generate",
+        "description": "'yes' if measurable functional progress is documented, 'no' if the note says there is none"
+      },
+      "PlanOfCareUpdated": {
+        "type": "string",
+        "method": "generate",
+        "description": "'yes' if an updated plan of care is signed, 'no' if not updated"
+      },
+      "Bmi": {
+        "type": "number",
+        "method": "extract",
+        "description": "Body mass index",
+        "estimateSourceAndConfidence": true
+      },
+      "SupervisedDietMonths": {
+        "type": "integer",
+        "method": "generate",
+        "description": "Months of medically supervised diet completed"
+      },
+      "PsychEvaluation": {
+        "type": "string",
+        "method": "generate",
+        "description": "'yes' if a pre-operative psychological evaluation is completed, 'no' if pending or not completed"
+      }
+    }
+  },
+  "models": {
+    "completion": "gpt-5.2",
+    "embedding": "text-embedding-3-large"
+  }
+}

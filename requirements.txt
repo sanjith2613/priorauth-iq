@@ -1,0 +1,21 @@
+# Core (offline mode needs only these)
+pandas==2.3.3
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.7.2
+joblib==1.5.2
+threadpoolctl==3.6.0
+networkx==3.6.1
+streamlit==1.67.0
+plotly==6.3.1
+pypdf==7.1.1
+fpdf2==2.8.9
+python-dotenv==1.2.4
+requests==2.34.2
+pytest==8.4.2
+# Azure + Microsoft Graph (used only when you add keys to .env)
+azure-core==1.41.0
+azure-ai-documentintelligence==1.0.2
+azure-ai-contentunderstanding==1.1.0
+azure-search-documents==12.1.0
+msal==1.39.0

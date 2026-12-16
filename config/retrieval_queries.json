@@ -1,0 +1,156 @@
+[
+  {
+    "id": "RQ_01",
+    "query": "lumbar MRI request for member MBR_00412",
+    "relevant": [
+      "PAR_0001"
+    ]
+  },
+  {
+    "id": "RQ_02",
+    "query": "MBR_00418 lumbar spine MRI",
+    "relevant": [
+      "PAR_0005",
+      "PAR_0023"
+    ]
+  },
+  {
+    "id": "RQ_03",
+    "query": "foot drop progressive neurological deficit",
+    "relevant": [
+      "CLN_0002"
+    ]
+  },
+  {
+    "id": "RQ_04",
+    "query": "sleep study requests",
+    "relevant": [
+      "PAR_0013",
+      "PAR_0014",
+      "PAR_0015",
+      "PAR_0016",
+      "PAR_0017"
+    ]
+  },
+  {
+    "id": "RQ_05",
+    "query": "attended polysomnography heart failure",
+    "relevant": [
+      "PAR_0015",
+      "CLN_0015"
+    ]
+  },
+  {
+    "id": "RQ_06",
+    "query": "home sleep test inconclusive",
+    "relevant": [
+      "CLN_0013"
+    ]
+  },
+  {
+    "id": "RQ_07",
+    "query": "knee arthroscopy meniscectomy requests",
+    "relevant": [
+      "PAR_0008",
+      "PAR_0009",
+      "PAR_0010",
+      "PAR_0011",
+      "PAR_0012"
+    ]
+  },
+  {
+    "id": "RQ_08",
+    "query": "meniscal tear without advanced imaging",
+    "relevant": [
+      "CLN_0009"
+    ]
+  },
+  {
+    "id": "RQ_09",
+    "query": "additional physical therapy records for PAR_0010",
+    "relevant": [
+      "ADD_0010",
+      "PAR_0010"
+    ]
+  },
+  {
+    "id": "RQ_10",
+    "query": "physical therapy no measurable functional progress",
+    "relevant": [
+      "CLN_0019"
+    ]
+  },
+  {
+    "id": "RQ_11",
+    "query": "therapy beyond 20 visits for knee osteoarthritis",
+    "relevant": [
+      "PAR_0018",
+      "PAR_0021",
+      "PAR_0024"
+    ]
+  },
+  {
+    "id": "RQ_12",
+    "query": "sleeve gastrectomy BMI 42.3 type 2 diabetes",
+    "relevant": [
+      "CLN_0025"
+    ]
+  },
+  {
+    "id": "RQ_13",
+    "query": "bariatric surgery requests for morbid obesity",
+    "relevant": [
+      "PAR_0025",
+      "PAR_0026",
+      "PAR_0027",
+      "PAR_0028",
+      "PAR_0030"
+    ]
+  },
+  {
+    "id": "RQ_14",
+    "query": "expedited requests",
+    "relevant": [
+      "PAR_0002",
+      "PAR_0011",
+      "PAR_0017"
+    ]
+  },
+  {
+    "id": "RQ_15",
+    "query": "requests from provider PRV_0109",
+    "relevant": [
+      "PAR_0005",
+      "PAR_0023",
+      "PAR_0025",
+      "PAR_0026"
+    ]
+  },
+  {
+    "id": "RQ_16",
+    "query": "radiculopathy lumbosacral",
+    "relevant": [
+      "PAR_0005",
+      "PAR_0007",
+      "PAR_0023"
+    ]
+  },
+  {
+    "id": "RQ_17",
+    "query": "obstructive sleep apnea comorbidity bariatric",
+    "relevant": [
+      "CLN_0027"
+    ]
+  },
+  {
+    "id": "RQ_18",
+    "query": "psychological evaluation completed sleeve gastrectomy",
+    "relevant": [
+      "CLN_0025",
+      "CLN_0026",
+      "CLN_0027",
+      "CLN_0029",
+      "CLN_0030"
+    ]
+  }
+]
