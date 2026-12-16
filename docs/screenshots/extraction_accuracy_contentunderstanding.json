@@ -1,0 +1,35 @@
+{
+  "overall": 1.0,
+  "n_fields": 376,
+  "by_field": {
+    "cpt_code": 1.0,
+    "facts.bmi": 1.0,
+    "facts.comorbidity": 1.0,
+    "facts.conservative_weeks": 1.0,
+    "facts.functional_progress": 1.0,
+    "facts.hst_result": 1.0,
+    "facts.imaging_confirmed": 1.0,
+    "facts.mechanical_symptoms": 1.0,
+    "facts.plan_of_care_updated": 1.0,
+    "facts.psych_eval": 1.0,
+    "facts.red_flag": 1.0,
+    "facts.supervised_diet_months": 1.0,
+    "icd10_code": 1.0,
+    "member_id": 1.0,
+    "org_id": 1.0,
+    "provider_id": 1.0,
+    "received_at": 1.0,
+    "request_id": 1.0,
+    "urgency": 1.0
+  },
+  "by_template": {
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0
+  },
+  "by_doc_type": {
+    "additional_info": 1.0,
+    "clinical_note": 1.0,
+    "pa_request": 1.0
+  }
+}

@@ -129,7 +129,7 @@
     }
   },
   "models": {
-    "completion": "gpt-5.2",
+    "completion": "gpt-4.1-mini",
     "embedding": "text-embedding-3-large"
   }
 }

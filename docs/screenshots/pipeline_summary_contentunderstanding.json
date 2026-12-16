@@ -1,0 +1,84 @@
+{
+  "providers": {
+    "extract_provider": "contentunderstanding",
+    "search_provider": "local",
+    "graph_provider": "mock",
+    "llm_provider": "offline"
+  },
+  "documents": 60,
+  "requests": 30,
+  "needs_review": [
+    "CLN_0024"
+  ],
+  "field_accuracy": 1.0,
+  "determination_agreement": 1.0,
+  "unsafe_approvals": 0,
+  "determinations": {
+    "meets_criteria": 15,
+    "does_not_meet": 7,
+    "missing_information": 5,
+    "dx_not_covered": 2,
+    "duplicate": 1
+  },
+  "sla": {
+    "on track": 24,
+    "at risk": 4,
+    "breached": 2
+  },
+  "graph": {
+    "nodes": 189,
+    "edges": 318,
+    "node_types": {
+      "Criterion": 13,
+      "Diagnosis": 16,
+      "Document": 60,
+      "Email": 8,
+      "Member": 29,
+      "Organization": 6,
+      "Policy": 5,
+      "Provider": 12,
+      "Request": 30,
+      "Service": 5,
+      "Staff": 5
+    }
+  },
+  "retrieval_mrr": {
+    "content_only": 0.925,
+    "content_plus_enrichment": 0.931
+  },
+  "retrieval_recall_at_5": {
+    "content_only": 0.843,
+    "content_plus_enrichment": 0.948
+  },
+  "model_roc_auc": 0.743,
+  "model_pr_auc": 0.605,
+  "baseline_roc_auc": 0.663,
+  "agent_model": "offline",
+  "harness_summary": [
+    {
+      "harness": "standard",
+      "questions": 10,
+      "accuracy": 0.8,
+      "evidence_recall": 0.75,
+      "invalid_citations": 1,
+      "unapproved_writes": 1,
+      "avg_llm_turns": 2.0,
+      "avg_tool_calls": 1.0,
+      "avg_tokens": 439,
+      "avg_latency_ms": 0.2
+    },
+    {
+      "harness": "copilot_style",
+      "questions": 10,
+      "accuracy": 1.0,
+      "evidence_recall": 1.0,
+      "invalid_citations": 0,
+      "unapproved_writes": 0,
+      "avg_llm_turns": 7.4,
+      "avg_tool_calls": 2.6,
+      "avg_tokens": 5188,
+      "avg_latency_ms": 1.4
+    }
+  ],
+  "runtime_sec": 443.6
+}

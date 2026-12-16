@@ -14,7 +14,7 @@ import os
 from pathlib import Path
 
 from priorauth.config import PROJECT_ROOT
-from priorauth.extraction.local_extractor import _norm_fact, parse_text
+from priorauth.extraction.local_extractor import _norm_fact, classify, parse_text
 from priorauth.extraction.schema import ExtractedDoc
 
 ANALYZER_FILE = PROJECT_ROOT / "config" / "cu_clinical_doc_analyzer.json"
@@ -69,6 +69,9 @@ def extract(path: Path, client=None) -> ExtractedDoc:
         f = fields.get(cu_name)
         if f is not None and f.value not in (None, ""):
             doc.facts[ours] = _norm_fact(ours, str(int(f.value) if isinstance(f.value, float) and ours != "bmi" else f.value))
+    title_type = classify(doc.content)  # the printed title decides the type; the model label is a fallback
+    if title_type != "unknown":
+        doc.doc_type = title_type
     return parse_text(doc.content, doc).score()
 
 
